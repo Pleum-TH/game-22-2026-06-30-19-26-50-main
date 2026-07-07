@@ -1,0 +1,194 @@
+[gd_scene format=3 uid="uid://cayvkw1ipl4ie"]
+
+[ext_resource type="Script" uid="uid://c8203yi5aev7l" path="res://mob.gd" id="1_v0x67"]
+[ext_resource type="Texture2D" uid="uid://brjb672n5vbf0" path="res://enemy3/0_Skeleton_Crusader_Running_000.png" id="2_ablnv"]
+[ext_resource type="Texture2D" uid="uid://b4to5lgh1pmld" path="res://enemy3/0_Skeleton_Crusader_Running_001.png" id="3_ora81"]
+[ext_resource type="Texture2D" uid="uid://bcxrrls3ruh60" path="res://enemy3/0_Skeleton_Crusader_Running_002.png" id="4_mvl7c"]
+[ext_resource type="Texture2D" uid="uid://drj5knsnvycms" path="res://enemy3/0_Skeleton_Crusader_Running_003.png" id="5_xg2go"]
+[ext_resource type="Texture2D" uid="uid://dfye8jk6xm286" path="res://enemy3/0_Skeleton_Crusader_Running_004.png" id="6_v0e4p"]
+[ext_resource type="Texture2D" uid="uid://ds7xxbxi4wrpv" path="res://enemy3/0_Skeleton_Crusader_Running_005.png" id="7_sdeej"]
+[ext_resource type="Texture2D" uid="uid://dy0mj6oaa25i" path="res://enemy3/0_Skeleton_Crusader_Running_006.png" id="8_obqkd"]
+[ext_resource type="Texture2D" uid="uid://dn2ag4s4e1h1g" path="res://enemy3/0_Skeleton_Crusader_Running_007.png" id="9_71xlh"]
+[ext_resource type="Texture2D" uid="uid://8wmdqb6s6orb" path="res://enemy3/0_Skeleton_Crusader_Running_008.png" id="10_uqo5s"]
+[ext_resource type="Texture2D" uid="uid://b527ou6uikfu5" path="res://enemy3/0_Skeleton_Crusader_Running_009.png" id="11_3fad7"]
+[ext_resource type="Texture2D" uid="uid://cr0b6dbxp6cgr" path="res://enemy3/0_Skeleton_Crusader_Running_010.png" id="12_pbs6q"]
+[ext_resource type="Texture2D" uid="uid://dq231e23oqrom" path="res://enemy3/0_Skeleton_Crusader_Running_011.png" id="13_da826"]
+[ext_resource type="Texture2D" uid="uid://b7hcjb23xarge" path="res://enemy2/0_Skeleton_Crusader_Running_000.png" id="14_31uyy"]
+[ext_resource type="Texture2D" uid="uid://ch13j8kfyaevx" path="res://enemy2/0_Skeleton_Crusader_Running_001.png" id="15_xve3s"]
+[ext_resource type="Texture2D" uid="uid://cojura2law1b" path="res://enemy2/0_Skeleton_Crusader_Running_002.png" id="16_tjl12"]
+[ext_resource type="Texture2D" uid="uid://burogkeemhxu4" path="res://enemy2/0_Skeleton_Crusader_Running_003.png" id="17_qgerg"]
+[ext_resource type="Texture2D" uid="uid://bm0ye6pd8ftjn" path="res://enemy2/0_Skeleton_Crusader_Running_004.png" id="18_f3a0p"]
+[ext_resource type="Texture2D" uid="uid://c4y6severhpi0" path="res://enemy2/0_Skeleton_Crusader_Running_005.png" id="19_bu5ox"]
+[ext_resource type="Texture2D" uid="uid://c8x6ls85bikse" path="res://enemy2/0_Skeleton_Crusader_Running_006.png" id="20_v0x67"]
+[ext_resource type="Texture2D" uid="uid://bkkyepruhy16b" path="res://enemy2/0_Skeleton_Crusader_Running_007.png" id="21_8xade"]
+[ext_resource type="Texture2D" uid="uid://b4t2qyd4vixai" path="res://enemy2/0_Skeleton_Crusader_Running_008.png" id="22_6ivmi"]
+[ext_resource type="Texture2D" uid="uid://dtsrdtv3rs6l1" path="res://enemy2/0_Skeleton_Crusader_Running_009.png" id="23_e2eee"]
+[ext_resource type="Texture2D" uid="uid://dkmdk4y2hj2l3" path="res://enemy2/0_Skeleton_Crusader_Running_010.png" id="24_h270i"]
+[ext_resource type="Texture2D" uid="uid://c5um0wmcyy84n" path="res://enemy2/0_Skeleton_Crusader_Running_011.png" id="25_wxpah"]
+[ext_resource type="Texture2D" uid="uid://d1edgeq845s71" path="res://enemy/0_Skeleton_Crusader_Running_000.png" id="26_65myl"]
+[ext_resource type="Texture2D" uid="uid://b2qsnkojbhu4o" path="res://enemy/0_Skeleton_Crusader_Running_001.png" id="27_nmn77"]
+[ext_resource type="Texture2D" uid="uid://dqu0vs7cm48ns" path="res://enemy/0_Skeleton_Crusader_Running_002.png" id="28_cg22p"]
+[ext_resource type="Texture2D" uid="uid://cjssjxy3a1hwp" path="res://enemy/0_Skeleton_Crusader_Running_003.png" id="29_fp3ea"]
+[ext_resource type="Texture2D" uid="uid://kni4puakblof" path="res://enemy/0_Skeleton_Crusader_Running_004.png" id="30_p26mc"]
+[ext_resource type="Texture2D" uid="uid://dwslwdwh1oto1" path="res://enemy/0_Skeleton_Crusader_Running_005.png" id="31_lil52"]
+[ext_resource type="Texture2D" uid="uid://bwqdfxoqd2uks" path="res://enemy/0_Skeleton_Crusader_Running_006.png" id="32_6c41c"]
+[ext_resource type="Texture2D" uid="uid://do4r6hoqqsqg" path="res://enemy/0_Skeleton_Crusader_Running_007.png" id="33_7aglf"]
+[ext_resource type="Texture2D" uid="uid://b1pqlgqov1oik" path="res://enemy/0_Skeleton_Crusader_Running_008.png" id="34_c1jlw"]
+[ext_resource type="Texture2D" uid="uid://cik4husujs1na" path="res://enemy/0_Skeleton_Crusader_Running_009.png" id="35_8865o"]
+[ext_resource type="Texture2D" uid="uid://cu26hhqaqdjw3" path="res://enemy/0_Skeleton_Crusader_Running_010.png" id="36_1ts7x"]
+[ext_resource type="Texture2D" uid="uid://do625mryij6or" path="res://enemy/0_Skeleton_Crusader_Running_011.png" id="37_n7rls"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xfvfm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ablnv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ora81")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_mvl7c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_xg2go")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_v0e4p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_sdeej")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_obqkd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_71xlh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_uqo5s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_3fad7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_pbs6q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_da826")
+}],
+"loop": 1,
+"name": &"fly",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_31uyy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_xve3s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_tjl12")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_qgerg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_f3a0p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_bu5ox")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_v0x67")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_8xade")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_6ivmi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_e2eee")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_h270i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_wxpah")
+}],
+"loop": 1,
+"name": &"swim",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("26_65myl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_nmn77")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_cg22p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_fp3ea")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_p26mc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_lil52")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_6c41c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_7aglf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_c1jlw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_8865o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_1ts7x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_n7rls")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 16.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_4nutx"]
+radius = 24.240421
+height = 60.601074
+
+[node name="Mob" type="RigidBody2D" unique_id=327500120 groups=["mobs"]]
+gravity_scale = 0.0
+script = ExtResource("1_v0x67")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1940415316]
+position = Vector2(82.454544, 86.52067)
+rotation = 1.4747367
+scale = Vector2(0.10006551, 0.08554023)
+sprite_frames = SubResource("SpriteFrames_xfvfm")
+animation = &"fly"
+frame_progress = 0.27042702
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=355795635]
+position = Vector2(81.99999, 87)
+rotation = -1.4919848
+shape = SubResource("CapsuleShape2D_4nutx")
+metadata/_edit_group_ = true
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1118365616]
+position = Vector2(62, 67)
+rect = Rect2(-6, -2, 58, 44)
+metadata/_edit_group_ = true
+
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

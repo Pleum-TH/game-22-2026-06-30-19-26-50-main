@@ -1,0 +1,107 @@
+[gd_scene format=3 uid="uid://c1a5akf8xjgvv"]
+
+[ext_resource type="Script" uid="uid://byk0f3ekcmwos" path="res://player.gd" id="1_urp6f"]
+[ext_resource type="Texture2D" uid="uid://dkp473xm3ph45" path="res://new folder/0_Valkyrie_Jump Start_000.png" id="2_pylmc"]
+[ext_resource type="Texture2D" uid="uid://b5rrxf34lrrns" path="res://new folder/0_Valkyrie_Jump Start_001.png" id="3_pbfsw"]
+[ext_resource type="Texture2D" uid="uid://oxcsjxymlvj7" path="res://new folder/0_Valkyrie_Jump Start_002.png" id="4_5tmop"]
+[ext_resource type="Texture2D" uid="uid://b8pm6krstpdko" path="res://new folder/0_Valkyrie_Jump Start_003.png" id="5_7ahtn"]
+[ext_resource type="Texture2D" uid="uid://cmxb01deeaw" path="res://new folder/0_Valkyrie_Jump Start_005.png" id="6_7lmhl"]
+[ext_resource type="Texture2D" uid="uid://dvpo02dpjk5sm" path="res://new folder/0_Valkyrie_Jump Start_004.png" id="7_dx0e4"]
+[ext_resource type="Texture2D" uid="uid://cdt6eeu6q6ck8" path="res://new folder/0_Valkyrie_Running_000.png" id="8_jm5j8"]
+[ext_resource type="Texture2D" uid="uid://b5e15it21k82s" path="res://new folder/0_Valkyrie_Running_001.png" id="9_7hik5"]
+[ext_resource type="Texture2D" uid="uid://bsfb1c05le5vi" path="res://new folder/0_Valkyrie_Running_002.png" id="10_qtqh7"]
+[ext_resource type="Texture2D" uid="uid://ov845km6tidv" path="res://new folder/0_Valkyrie_Running_003.png" id="11_2wuci"]
+[ext_resource type="Texture2D" uid="uid://bftce82cs3wch" path="res://new folder/0_Valkyrie_Running_004.png" id="12_iruf7"]
+[ext_resource type="Texture2D" uid="uid://52w55rkjebxv" path="res://new folder/0_Valkyrie_Running_005.png" id="13_j5n4i"]
+[ext_resource type="Texture2D" uid="uid://duvqop8vka7tj" path="res://new folder/0_Valkyrie_Running_006.png" id="14_634y6"]
+[ext_resource type="Texture2D" uid="uid://cvv0iv566ub26" path="res://new folder/0_Valkyrie_Running_007.png" id="15_efrwb"]
+[ext_resource type="Texture2D" uid="uid://b268fsi8wo1y8" path="res://new folder/0_Valkyrie_Running_008.png" id="16_hiqhm"]
+[ext_resource type="Texture2D" uid="uid://fx3v63c4lv86" path="res://new folder/0_Valkyrie_Running_009.png" id="17_tkwlq"]
+[ext_resource type="Texture2D" uid="uid://cfbmfgdu617o5" path="res://new folder/0_Valkyrie_Running_010.png" id="18_hl5qd"]
+[ext_resource type="Texture2D" uid="uid://cckqsnudhnbpd" path="res://new folder/0_Valkyrie_Running_011.png" id="19_ek41f"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xfvfm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_pylmc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_pbfsw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_5tmop")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_7ahtn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_7lmhl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_dx0e4")
+}],
+"loop": 1,
+"name": &"up",
+"speed": 18.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_jm5j8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_7hik5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_qtqh7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_2wuci")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_iruf7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_j5n4i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_634y6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_efrwb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_hiqhm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_tkwlq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_hl5qd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_ek41f")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 18.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_3p33p"]
+radius = 29.0
+height = 82.0
+
+[node name="Player" type="Area2D" unique_id=951473649]
+script = ExtResource("1_urp6f")
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2060922864]
+scale = Vector2(0.13444443, 0.13111109)
+sprite_frames = SubResource("SpriteFrames_xfvfm")
+animation = &"walk"
+frame_progress = 0.089610025
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=858299171]
+shape = SubResource("CapsuleShape2D_3p33p")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

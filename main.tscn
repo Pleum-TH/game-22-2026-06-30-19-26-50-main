@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://dospsmlmvq7ja"]
+
+[ext_resource type="Script" uid="uid://ii4oqpuwxtm6" path="res://main.gd" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://c1a5akf8xjgvv" path="res://player.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://cayvkw1ipl4ie" path="res://mob.tscn" id="2_1bvp3"]
+[ext_resource type="PackedScene" path="res://hud.tscn" id="3_hud"]
+[ext_resource type="AudioStream" path="res://dodge_the_creeps_2d_assets/art/House In a Forest Loop.ogg" id="4_music"]
+[ext_resource type="AudioStream" path="res://dodge_the_creeps_2d_assets/art/gameover.wav" id="5_death"]
+
+[sub_resource type="Curve2D" id="Curve2D_0xm2m"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 480, 0, 0, 0, 0, 0, 480, 718, 0, 0, 0, 0, 481, 719, 0, 0, 0, 0, 0, 719, 0, 0, 0, 0, 0, -1)
+}
+point_count = 6
+
+[node name="Main" type="Node2D" unique_id=1912163961]
+script = ExtResource("1_h2yge")
+mob_scene = ExtResource("2_1bvp3")
+
+[node name="Player" parent="." unique_id=951473649 instance=ExtResource("1_ig7tw")]
+position = Vector2(241, 233)
+
+[node name="MobTimer" type="Timer" parent="." unique_id=1166887486]
+wait_time = 0.5
+
+[node name="ScoreTimer" type="Timer" parent="." unique_id=891465234]
+
+[node name="StartTimer" type="Timer" parent="." unique_id=1817300594]
+wait_time = 2.0
+one_shot = true
+
+[node name="StartPosition" type="Marker2D" parent="." unique_id=1964401517]
+position = Vector2(240, 450)
+
+[node name="MobPath" type="Path2D" parent="." unique_id=1766755948]
+curve = SubResource("Curve2D_0xm2m")
+
+[node name="MobSpawnLocation" type="PathFollow2D" parent="MobPath" unique_id=309281042]
+position = Vector2(0, -1)
+rotation = 0.0020833302
+
+[node name="HUD" parent="." unique_id=123456 instance=ExtResource("3_hud")]
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=999991]
+stream = ExtResource("4_music")
+
+[node name="DeathSound" type="AudioStreamPlayer" parent="." unique_id=999992]
+stream = ExtResource("5_death")
+
+[connection signal="hit" from="Player" to="." method="game_over"]
+[connection signal="timeout" from="MobTimer" to="." method="_on_mob_timer_timeout"]
+[connection signal="timeout" from="ScoreTimer" to="." method="_on_score_timer_timeout"]
+[connection signal="timeout" from="StartTimer" to="." method="_on_start_timer_timeout"]
+[connection signal="start_game" from="HUD" to="." method="new_game"]
